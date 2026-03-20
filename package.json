@@ -1,0 +1,13 @@
+{
+  "name": "openalmanac-remote",
+  "type": "module",
+  "scripts": {
+    "start": "node openalmanac-remote.mjs"
+  },
+  "dependencies": {
+    "openalmanac": "^0.2.17"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
